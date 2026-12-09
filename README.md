@@ -12,11 +12,13 @@ Landing page de una sola página para presentar servicios de auditoría de softw
 
 ## Vista previa y validación
 
-Agregar las evidencias solicitadas antes de entregar:
+El entregable solicita estas tres evidencias. Guárdalas en `docs/screenshots/` y actualiza los enlaces cuando estén disponibles:
 
-- Captura móvil a 375 px: [Pendiente: agregar captura]
-- Captura de escritorio a 1440 px: [Pendiente: agregar captura]
-- Captura o enlace del resultado del validador W3C: [Pendiente: validar y agregar evidencia]
+| Evidencia | Qué debe mostrar | Archivo sugerido | Estado |
+|---|---|---|---|
+| Vista móvil | La página a 375 px de ancho | `docs/screenshots/mobile-375.png` | Pendiente |
+| Vista de escritorio | La página a 1440 px de ancho | `docs/screenshots/desktop-1440.png` | Pendiente |
+| Validador W3C | El resultado de validar el HTML | `docs/screenshots/w3c-validation.png` | Pendiente |
 
 ## Secciones
 
