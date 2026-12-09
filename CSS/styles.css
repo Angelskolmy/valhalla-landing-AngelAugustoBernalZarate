@@ -1,0 +1,523 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+
+
+    --color-accent: #D6F98A;
+    --color-on-accent: #0D121C;
+
+
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+
+
+    --color-error: #FF6B6B;
+
+
+    --font-family: 'Inter', sans-serif;
+
+}
+
+.drasil {
+    padding: 0px;
+    margin: 0px;
+    background-image: url("../ASSETS/img/Neon Green Diagonal Gradient Background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.Yig {
+    margin-bottom: 4rem;
+}
+
+.Djin {
+
+    padding: 1.2rem;
+    background-color: transparent;
+    position: relative;
+    z-index: 1;
+
+}
+
+.asterix {
+    margin-left: 3rem;
+    text-decoration: none;
+    font-family: var(--font-family);
+    font-weight: 800;
+    font-size: 1.7rem;
+    background: linear-gradient(90deg, #ffffff, #D6F98A);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+.rovlock {
+    display: flex;
+    justify-content: end;
+    gap: 2rem;
+    margin-right: 3rem;
+}
+
+.falcon {
+
+    text-decoration: none;
+    font-family: var(--font-family);
+    color: var(--color-text);
+    font-size: 1rem;
+
+}
+
+.falcon:hover {
+
+    color: var(--color-accent);
+
+}
+
+
+
+.higlord {
+
+    font-family: var(--font-family);
+    color: var(--color-text);
+    font-size: 4.5rem;
+    font-weight: 800;
+    text-align: center;
+
+}
+
+.overlord {
+
+    display: inline-block;
+    background: linear-gradient(90deg, #D6F98A 0%, #FFFFFF 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+
+}
+
+
+.turin {
+
+    text-align: center;
+    font-family: var(--font-family);
+    color: var(--color-muted);
+    width: calc(100% - 2rem);
+    max-width: 698px;
+    margin: 1rem auto 0;
+
+}
+
+.soloc {
+    display: flex;
+    align-items: center;
+    width: 90%;
+    max-width: 450px;
+    margin: 1.5rem auto;
+    padding: 3px;
+    border: 1px solid rgba(214, 249, 138, 0.7);
+    border-radius: 999px;
+}
+
+.antaloc {
+    flex: 1;
+    min-width: 0;
+    padding: 0.65rem 1rem;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #fff;
+    font: inherit;
+}
+
+.antaloc::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.soloc:focus-within {
+    border-color: #D6F98A;
+}
+
+.Reloc {
+    padding: 0.65rem 1.25rem;
+    border: 0;
+    border-radius: 999px;
+    background: #D6F98A;
+    color: #0D121C;
+    font: inherit;
+    white-space: nowrap;
+    cursor: pointer;
+    font-family: var(--font-family);
+    font-weight: 700;
+}
+
+.crazus {
+    align-items: center;
+}
+
+.estasis {
+    padding-top: 2rem;
+    margin-bottom: 4rem;
+
+}
+
+.ankalagon {
+    margin-top: 15rem;
+}
+
+.amdurin {
+    margin-top: 10rem;
+}
+
+.tru {
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background-color: var(--color-footer);
+    font-family: var(--font-family);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-accent);
+    text-decoration: none;
+    text-align: center;
+    max-width: 6rem;
+    border: 0.1px solid var(--color-accent);
+}
+
+.tru:hover {
+    color: var(--color-bg);
+    background-color: var(--color-accent);
+    border: 0.1px solid var(--color-surface);
+}
+
+.estanos {
+    padding: 0.65rem 1.25rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--color-accent);
+    color: var(--color-bg);
+    font: inherit;
+    white-space: nowrap;
+    cursor: pointer;
+    font-family: var(--font-family);
+    font-weight: 700;
+    border: 0.1px solid var(--color-accent);
+}
+
+.estanos:hover {
+    color: var(--color-accent);
+    background-color: var(--color-footer);
+    border: 0.1px solid var(--color-accent);
+}
+
+.trulov {
+    font-family: var(--font-family);
+    font-size: 4rem;
+    color: var(--color-text);
+    font-weight: 700;
+    text-align: start;
+    margin-bottom: 2rem;
+}
+
+.durin {
+    font-family: var(--font-family);
+    font-size: 1rem;
+    color: var(--color-muted);
+    font-weight: 400;
+    text-align: start;
+    margin-bottom: 2rem;
+    line-height: 1.7rem;
+    max-width: 45rem;
+}
+
+.heracles {
+    justify-content: center;
+    padding: 2rem;
+}
+
+.coreo,
+.core {
+    box-sizing: border-box;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.core {
+    justify-content: center;
+}
+
+.rowsnow {
+    background-image: url("../ASSETS/img/Gemini_Generated_Image_f5l9lzf5l9lzf5l9.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 94%;
+    min-height: 35rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    border: 1px solid var(--color-accent);
+    margin-inline: auto;
+}
+
+.kirgis .kartus {
+    box-sizing: border-box;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.trelos {
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background-color: var(--color-footer);
+    font-family: var(--font-family);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-accent);
+    text-decoration: none;
+    text-align: center;
+    max-width: 8rem;
+    border: 0.1px solid var(--color-accent);
+}
+
+.trelos:hover {
+    color: var(--color-bg);
+    background-color: var(--color-accent);
+    border: 0.1px solid var(--color-surface);
+}
+
+.rosLan{ 
+    align-items: center; 
+    justify-content: center; 
+    padding: 3rem; 
+    margin-left: 4rem;
+} 
+.kartus{ 
+    align-items: center;
+}
+
+.Rostob {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0; 
+    gap: 4rem;
+}
+
+.Ghoul {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem; 
+}
+
+.Razal svg {
+    width: 1.2rem;
+    height: 1.2rem;
+    fill: none;
+    stroke: var(--color-bg);
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.Ghoul h3 {
+    margin: 0 0 0.35rem;
+    color: var(--color-text); 
+    font-family: var(--font-family); 
+    font-weight: 900; 
+    font-size: 2rem;
+}
+
+.Ghoul p {
+    margin: 0;
+    color: var(--color-muted);
+    line-height: 1.5;
+    font-family: var(--font-family); 
+    font-weight: 600; 
+    font-size: 1.5rem; 
+    max-width: 35rem;
+}
+
+.Razal {
+    display: grid;
+    place-items: center;
+    flex: 0 0 2.5rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background: var(--color-accent);
+}
+
+.Razal svg {
+    width: 1.2rem;
+    height: 1.2rem;
+    fill: none;
+    stroke: var(--color-on-accent);
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+} 
+
+.fin{ 
+    background-color: var(--color-surface); 
+    padding: 1rem;
+}
+
+.focalor {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  list-style: none;
+  padding: 0; 
+  gap: 4rem; 
+  margin-right: 3rem;
+} 
+
+.luter a{ 
+    
+    text-decoration: none; 
+    color: var(--color-text); 
+    font-family: var(--font-family); 
+    font-size: 1rem;
+} 
+
+.persio{ 
+    color: var(--color-text); 
+    font-family: var(--font-family); 
+    font-size: 1rem;
+} 
+
+.help-section {
+  padding: 3rem 2.5rem;
+}
+
+.faq-accordion .accordion-item {
+  color: var(--color-text);
+  background: transparent;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.faq-accordion .accordion-item:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.faq-accordion .accordion-button,
+.faq-accordion .accordion-button:not(.collapsed) {
+  padding: 1.25rem 0.4rem;
+  color: var(--color-text);
+  background: transparent;
+  box-shadow: none;
+  font-family: var(--font-family);
+  font-size: clamp(1rem, 1.2vw, 1.25rem);
+}
+
+.faq-accordion .accordion-button:focus {
+  box-shadow: none;
+}
+
+.faq-accordion .accordion-button::after {
+  content: "+";
+  display: grid;
+  place-items: center;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  background-image: none;
+  color: var(--color-bg);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1;
+  transform: none;
+}
+
+.faq-accordion .accordion-button:not(.collapsed)::after {
+  content: "−";
+  transform: none;
+}
+
+.faq-accordion .accordion-body {
+  padding: 0.25rem 0.4rem 1.25rem;
+  color: var(--color-muted);
+  font-family: var(--font-family);
+  font-size: clamp(1rem, 1.2vw, 1.25rem);
+  line-height: 1.6;
+}
+
+.help-title {
+  margin-bottom: 0.75rem;
+  color: var(--color-text);
+  font-family: var(--font-family);
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.help-text {
+  max-width: 22rem;
+  color: var(--color-muted);
+  font-family: var(--font-family);
+  font-size: clamp(1rem, 1.2vw, 1.25rem);
+  line-height: 1.6;
+}
+
+.help-form {
+  width: 100%;
+  max-width: 20rem;
+  margin: 1.25rem 0 0;
+}
+
+.help-newsletter {
+  padding-left: 7rem;
+}
+
+@media (max-width: 991.98px) {
+  .help-newsletter {
+    padding-left: 2rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .help-section {
+    padding: 2rem 1rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+    .asterix {
+        margin-left: 0;
+        margin-bottom: 1rem;
+    }
+
+    .rovlock {
+        margin-right: 0;
+        gap: 0.75rem;
+        justify-content: flex-start;
+    }
+
+    .falcon:active,
+    .falcon:focus {
+        color: var(--color-accent);
+    }
+} 
+
+@media (max-width: 991.98px) { 
+    .rosLan{ 
+    align-items: center; 
+    justify-content: center; 
+    padding: 1rem; 
+    margin-left: 1rem; 
+    box-sizing: content-box; 
+    margin-right: 1rem;
+} 
+}
