@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Valhalla</title>
-    <link rel="stylesheet" href="../librerias/css/bootstrap.min.css">
-    <link rel="stylesheet" href="../CSS/styles.css">
-    <script src="../librerias/js/bootstrap.bundle.js"></script>
+    <link rel="stylesheet" href="librerias/css/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/styles.css">
+    <script src="librerias/js/bootstrap.bundle.js"></script>
 </head>
 
 <body>
@@ -41,7 +41,7 @@
                             </li>
 
                             <li class="nav-item">
-                                <a class="falcon active" href="#">Testimonials</a>
+                                <a class="falcon active" href="#testimonials">Testimonials</a>
                             </li>
 
                             <li class="nav-item">
@@ -217,6 +217,84 @@
             </div>
         </section>
 
+        <section class="container-fluid testimonials-section" id="testimonials"
+            aria-labelledby="testimonials-title">
+            <div class="row testimonials-header align-items-center">
+                <div class="col-12 col-lg-8">
+                    <p class="testimonials-label">Testimonios</p>
+                    <h2 class="testimonials-title" id="testimonials-title">
+                        Lo que dicen nuestros clientes
+                    </h2>
+                </div>
+                <div class="col-12 col-lg-4">
+                    <div class="testimonial-controls" aria-label="Controles del carrusel">
+                        <button class="testimonial-control testimonial-control-prev" type="button"
+                            data-testimonial-prev aria-label="Testimonio anterior">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 12H5m7 7-7-7 7-7" />
+                            </svg>
+                        </button>
+                        <button class="testimonial-control testimonial-control-next" type="button"
+                            data-testimonial-next aria-label="Siguiente testimonio">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 12h14m-7-7 7 7-7 7" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-viewport" data-testimonial-carousel
+                aria-roledescription="carrusel" aria-label="Testimonios de clientes">
+                <div class="testimonial-track">
+                    <article class="testimonial-card is-active" data-testimonial-card data-testimonial-index="0">
+                        <div class="testimonial-author">
+                            <img class="testimonial-avatar"
+                                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80"
+                                alt="" loading="lazy">
+                            <div>
+                                <h3>Amelia Ortiz</h3>
+                                <p>Gerente general</p>
+                            </div>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            <p>Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
+                        </blockquote>
+                    </article>
+
+                    <article class="testimonial-card" data-testimonial-card data-testimonial-index="1">
+                        <div class="testimonial-author">
+                            <img class="testimonial-avatar"
+                                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80"
+                                alt="" loading="lazy">
+                            <div>
+                                <h3>Jacobo Restrepo</h3>
+                                <p>CTO</p>
+                            </div>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
+                        </blockquote>
+                    </article>
+
+                    <article class="testimonial-card" data-testimonial-card data-testimonial-index="2">
+                        <div class="testimonial-author">
+                            <img class="testimonial-avatar"
+                                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=80"
+                                alt="" loading="lazy">
+                            <div>
+                                <h3>Mariana Quintero</h3>
+                                <p>Líder de producto</p>
+                            </div>
+                        </div>
+                        <blockquote class="testimonial-quote">
+                            <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
+                        </blockquote>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <footer class="container-fluid fin">
 
             <div class="row">
@@ -241,6 +319,7 @@
 
 
     </main>
+    <script src="js/main.js" defer></script>
 </body>
 
 </html>

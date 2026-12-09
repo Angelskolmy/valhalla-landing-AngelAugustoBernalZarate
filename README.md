@@ -50,7 +50,7 @@ La página combina la grilla responsiva de Bootstrap con reglas propias en `CSS/
 ## Plus y uso de IA
 
 - **Plus A — sección de precios:** no implementada actualmente.
-- **Uso de IA:** sí. Se utilizó como apoyo puntual para consultas sobre CSS, Bootstrap, diseño responsivo y depuración de la interfaz; la implementación y sus decisiones deben ser revisadas y comprendidas por quien presenta el proyecto. La documentación detallada de prompts en `PROMPTS.md` queda pendiente.
+- **Uso de IA:** sí. Se utilizó como apoyo puntual para consultas sobre CSS, Bootstrap, diseño responsivo y depuración de la interfaz; la implementación y sus decisiones deben ser revisadas y comprendidas por quien presenta el proyecto. La recopilación de prompts está en [`PROMPTS.md`](./PROMPTS.md); el análisis ampliado solicitado para el Plus B queda pendiente.
 
 ## Retos encontrados
 
