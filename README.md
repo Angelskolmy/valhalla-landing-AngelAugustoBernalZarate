@@ -4,10 +4,10 @@ Landing page de una sola página para presentar servicios de auditoría de softw
 
 ## Datos de entrega
 
-- **Nombre completo:** [Completar]
-- **Clan:** [Completar]
-- **Cohorte:** [Completar]
-- **Repositorio:** [Agregar URL pública de GitHub]
+- **Nombre completo:** [Angel Augusto Bernal Zarate]
+- **Clan:** [Ubuntu]
+- **Cohorte:** [8]
+- **Repositorio:** [ASSETS\img]
 - **Sitio publicado:** [Agregar URL de GitHub Pages]
 
 ## Vista previa y validación
@@ -16,9 +16,9 @@ El entregable solicita estas tres evidencias. Guárdalas en `docs/screenshots/` 
 
 | Evidencia | Qué debe mostrar | Archivo sugerido | Estado |
 |---|---|---|---|
-| Vista móvil | La página a 375 px de ancho | `docs/screenshots/mobile-375.png` | Pendiente |
-| Vista de escritorio | La página a 1440 px de ancho | `docs/screenshots/desktop-1440.png` | Pendiente |
-| Validador W3C | El resultado de validar el HTML | `docs/screenshots/w3c-validation.png` | Pendiente |
+| Vista móvil | La página a 375 px de ancho | `ASSETS\img\Screenshot From 2026-12-09 10-03-41.png` | Pendiente |
+| Vista de escritorio | La página a 1440 px de ancho | `ASSETS\img\image.png` | Pendiente |
+| Validador W3C | El resultado de validar el HTML | `ASSETS\img\Captura de pantalla 2026-12-10 073735.png` | Pendiente |
 
 ## Secciones
 
